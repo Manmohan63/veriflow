@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+engine/artifacts/
+engine/data/
+*.db
+*.har
+
+# Node / Next.js
+node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.chaos-state.json
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Prep, Pitch & Presentation Materials (local only)
+docs/PITCH.md
+*PITCH*
+*pitch*
+prep/
+slides/
+*presentation*
+*.pptx
+*.ppt
+*.key
+

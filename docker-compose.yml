@@ -1,0 +1,43 @@
+services:
+  engine:
+    build:
+      context: ./engine
+      dockerfile: Dockerfile
+    container_name: veriflow-engine
+    ports:
+      - "8000:8000"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - VERIFLOW_HEADLESS=true
+      - VERIFLOW_HOST=0.0.0.0
+      - VERIFLOW_PORT=8000
+      - VERIFLOW_DASHBOARD_INTERNAL_URL=http://dashboard:3000
+      - NEO4J_URI=${NEO4J_URI:-}
+      - NEO4J_USERNAME=${NEO4J_USERNAME:-neo4j}
+      - NEO4J_PASSWORD=${NEO4J_PASSWORD:-}
+    volumes:
+      - veriflow_artifacts:/app/artifacts
+      - veriflow_data:/app/data
+    shm_size: "1gb"
+    depends_on:
+      - dashboard
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: ./dashboard
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_ENGINE_URL: ${NEXT_PUBLIC_ENGINE_URL:-http://localhost:8000}
+    container_name: veriflow-dashboard
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_ENGINE_URL=${NEXT_PUBLIC_ENGINE_URL:-http://localhost:8000}
+    restart: unless-stopped
+
+volumes:
+  veriflow_artifacts:
+  veriflow_data:

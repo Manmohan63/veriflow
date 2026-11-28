@@ -1,0 +1,287 @@
+[
+  {
+    "code": "M01",
+    "category": "Renamed IDs",
+    "title": "Randomized Hex Chaos IDs",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      94.05,
+      1083.23,
+      280.75,
+      40.5,
+      125.96
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#mut_inp_8f3a`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M02",
+    "category": "Renamed IDs",
+    "title": "BEM Convention ID Refactor + Label Swap",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      125.14,
+      55.9,
+      52.1,
+      38.04,
+      84.79
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#voltaudio__header_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M03",
+    "category": "Renamed IDs",
+    "title": "Stripped IDs -> Semantic Attributes Only",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      61.49,
+      33.61,
+      31.12,
+      28.33,
+      52.9
+    ],
+    "sample_diff": "`#search-catalog-input` -> `input[aria-label=\"Search store catalog\"]`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M04",
+    "category": "Moved Buttons",
+    "title": "Mirrored Header Navigation Bar",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      42.53,
+      61.92,
+      52.76,
+      98.71,
+      295.79
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#mirrored-search-box`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M05",
+    "category": "Moved Buttons",
+    "title": "Relocated Top-Right Card Action Bar",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      33.2,
+      110.36,
+      41.33,
+      36.86,
+      37.53
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#top_dock_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M06",
+    "category": "Moved Buttons",
+    "title": "Sticky Bottom Checkout Dock",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      613.06,
+      279.32,
+      183.2,
+      266.96,
+      273.61
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#dock_mode_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M07",
+    "category": "Class Hierarchy",
+    "title": "Deep Nested Wrapper Refactor (3x DOM Depth)",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      137.38,
+      1200.66,
+      132.82,
+      346.72,
+      113.51
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#nested_v2_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M08",
+    "category": "Class Hierarchy",
+    "title": "Button-to-Anchor ARIA Role Refactor",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      248.64,
+      231.47,
+      152.24,
+      230.67,
+      261.66
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#aria_link_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M09",
+    "category": "Class Hierarchy",
+    "title": "Design System v3 Single-Column Overhaul",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      328.89,
+      217.74,
+      248.1,
+      231.76,
+      62.85
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#ds3_query_input`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M10",
+    "category": "Dynamic Modals",
+    "title": "150px Seasonal Promo Banner Y-Shift",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      244.42,
+      298.5,
+      175.3,
+      74.74,
+      339.74
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#promo_shifted_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M11",
+    "category": "Dynamic Modals",
+    "title": "Decoy Cookie Consent Dialog Overlay",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      735.62,
+      168.43,
+      275.76,
+      382.63,
+      336.5
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#cookie_era_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M12",
+    "category": "Dynamic Modals",
+    "title": "Dynamic Mini-Cart Drawer Transition",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      207.1,
+      178.26,
+      94.22,
+      101.04,
+      214.81
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#drawer_flow_search`",
+    "http_500_captured": 0,
+    "console_errors_captured": 0,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M13",
+    "category": "Injected 500 API",
+    "title": "Cart Telemetry 500 Internal Server Error + Chaos IDs",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      162.9,
+      337.97,
+      272.59,
+      189.45,
+      122.97
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#err500_search_inp`",
+    "http_500_captured": 1,
+    "console_errors_captured": 2,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M14",
+    "category": "Injected 500 API",
+    "title": "Recommendations 500 Degraded Fallback UI",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      63.51,
+      339.55,
+      65.16,
+      115.19,
+      306.93
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#degraded_fallback_search`",
+    "http_500_captured": 1,
+    "console_errors_captured": 2,
+    "false_positive_on_broken_state": false
+  },
+  {
+    "code": "M15",
+    "category": "Injected 500 API",
+    "title": "Inventory Sync 500 Retry + Full Chaos Overhaul",
+    "brittle_passed": false,
+    "veriflow_passed": true,
+    "selectors_healed": 5,
+    "healing_latencies_ms": [
+      63.62,
+      3447.57,
+      131.95,
+      85.31,
+      178.73
+    ],
+    "sample_diff": "`#search-catalog-input` -> `#chaos_max_inp_99`",
+    "http_500_captured": 1,
+    "console_errors_captured": 2,
+    "false_positive_on_broken_state": false
+  }
+]
