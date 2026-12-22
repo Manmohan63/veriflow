@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "veriflow_qa_network"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

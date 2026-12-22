@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "veriflow_qa_network",
+  "front_man": "veriflow_concierge",
+  "available": false,
+  "reason": "This is a static Open Agentic Web bundle; VeriFlow's optional FastAPI POST /mcp server runs when self-hosted from the repository."
+}

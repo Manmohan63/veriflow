@@ -1,0 +1,83 @@
+{
+  "brand": "VeriFlow QA Assistant",
+  "networks": [
+    {
+      "name": "veriflow_qa_network",
+      "front_man": "veriflow_concierge",
+      "hocon": "./veriflow_qa_network.network.json",
+      "description": "Inspect live DOM selectors, simulate selector breakage, run self-healing Playwright audits, and commit regression suites in your browser.",
+      "tags": [
+        "agentified-website",
+        "qa-automation",
+        "playwright",
+        "self-healing-e2e"
+      ],
+      "sample_queries": [
+        "What products and DOM selectors are currently on the Chaos Shop page?",
+        "Turn on selector chaos mode, add 1 SonicPulse ANC Wireless Headphones to the cart, and run a self-healing locator audit.",
+        "Commit a verified Playwright regression suite named 'Checkout Chaos Smoke' reviewed by Manmohan.",
+        "Can you charge my Visa card and ship the monitor to Bangalore?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local two-agent browser network and page-local QA actions; shares read-only catalog and selector telemetry with calling agentic websites via action bridge."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "veriflow_qa_network",
+    "front_man": "veriflow_concierge",
+    "available": false,
+    "reason": "This is a static Open Agentic Web bundle; VeriFlow's optional FastAPI POST /mcp server runs when self-hosted from the repository."
+  },
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "veriflow_qa_network",
+        "front_man": "veriflow_concierge",
+        "aliases": [
+          "veriflow_qa_network",
+          "veriflow_concierge"
+        ],
+        "url": "veriflow_qa_network"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_veriflow_state",
+      "add_cart_item",
+      "set_cart_quantity",
+      "set_selector_chaos",
+      "run_self_healing_audit",
+      "commit_regression_suite"
+    ]
+  }
+}

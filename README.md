@@ -12,6 +12,18 @@
 
 ---
 
+## 🌐 Open Agentic Web Live Bundle (`agentic_site/`)
+
+VeriFlow also ships a **100% browser-executed Open Agentic Website** (`agentic_site/`) conforming to the [Worldwide Agentic Web MVP Specification](https://github.com/cognizant-ai-labs/agentic-web):
+- **Live Open Agentic Website**: `https://manmohan63.github.io/veriflow/`
+- **Published Agent Network URL**: `https://manmohan63.github.io/veriflow/veriflow_qa_network`
+- **Multi-Agent Browser Network (`veriflow_qa_network.network.json`)**:
+  - `veriflow_concierge` (front agent for Chaos Shop catalog inspection & sandbox cart controls)
+  - `self_healing_qa_specialist` (specialist agent for live DOM selector chaos mutation, ARIA/bbox self-healing locator audits, and visitor-confirmed Playwright regression suite receipts)
+- **Zero-Server BYOK Privacy & Inter-Site Bridge**: Runs directly in the visitor's browser on their chosen LLM provider/key (Otari, OpenRouter, OpenAI, Gemini, Anthropic) and exposes a cross-origin read bridge (`bridge/action-bridge.html`) so partner Open Agentic Websites can query VeriFlow's QA catalog and selector benchmarks.
+
+---
+
 ## Highlights
 
 - **Multimodal Vision + Accessibility Planning (`engine/app/vision_planner.py`)**: Grounds plain-English flows (*"Search for wireless headphones, add the first result to cart, and verify the cart badge updates to 1"*) over live viewport screenshots and extracted ARIA/DOM maps (`role`, `aria-label`, `text`, `bounding_box`, `css_selector`), falling back deterministically when `GEMINI_API_KEY` is unset.

@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "veriflow_qa_network",
+      "front_man": "veriflow_concierge",
+      "aliases": [
+        "veriflow_qa_network",
+        "veriflow_concierge"
+      ],
+      "url": "veriflow_qa_network"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
